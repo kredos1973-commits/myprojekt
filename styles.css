@@ -1,0 +1,234 @@
+body{
+  background-color: #d6a7b8;
+}
+
+h1 {
+     font-family: "Indie Flower";
+     text-shadow: 2px 1px 7px rgba(0, 0, 0, 0.8);
+}
+
+img {
+    border-radius: 10px;
+    border: 3px solid black;
+    width: 100%;
+    box-shadow: 7px 4px 54px -19px rgba(0,0,0,0.78);
+}
+
+p {
+  text-shadow: 2px 1px 7px rgba(0, 0, 0, 0.8);
+   font-family:Bradley Hand, cursive;
+}
+
+h1 {
+    font-family:Bradley Hand, cursive;
+  text-shadow: 2px 1px 7px rgba(0, 0, 0, 0.8);
+}
+
+h2 {
+     font-family:Bradley Hand, cursive;
+     text-shadow: 2px 1px 7px rgba(0, 0, 0, 0.8);
+}
+
+h3 {
+     font-family:Bradley Hand, cursive;
+     text-shadow: 2px 1px 7px rgba(0, 0, 0, 0.8);
+}
+
+li {
+     font-family:Bradley Hand, cursive;
+     text-shadow: 2px 1px 7px rgba(0, 0, 0, 0.8);
+}
+
+ .e {
+     width: 20%;
+     border: 5px solid black;
+     border-radius: 5px;
+     padding: 20px;
+     background-color: #c48d89;
+     text-shadow: -1px 5px 7px rgba(0,0,0,0.62);
+      font-family:Bradley Hand, cursive;
+ }
+ 
+ .e:hover {
+     width: 20%;
+     border: 5px solid black;
+     border-radius: 5px;
+     padding: 20px;
+     background-color: #8a5e5b;
+     text-shadow: -1px 5px 7px rgba(0,0,0,0.62);
+      font-family:Bradley Hand, cursive;
+      transition: 0.5s;
+ }
+ 
+ .u {
+     width: 20%;
+     border: 5px solid black;
+     border-radius: 5px;
+     padding: 20px;
+     background-color: #d6bf90;
+     text-shadow: -1px 5px 7px rgba(0,0,0,0.62);
+      font-family:Bradley Hand, cursive;
+
+ }
+ 
+ .u:hover {
+     width: 20%;
+     border: 5px solid black;
+     border-radius: 5px;
+     padding: 20px;
+     background-color: #a38f67;
+     text-shadow: -1px 5px 7px rgba(0,0,0,0.62);
+      font-family:Bradley Hand, cursive;
+ transition: 0.5s;
+ }
+ 
+ .l {
+      width: 20%;
+     border: 5px solid black;
+     border-radius: 5px;
+     padding: 20px;
+     background-color: #52514e;
+     text-shadow: -1px 5px 7px rgba(0,0,0,0.62);
+      font-family:Bradley Hand, cursive;
+ }
+ 
+ .l:hover{
+      width: 20%;
+     border: 5px solid black;
+     border-radius: 5px;
+     padding: 20px;
+     background-color: #3b3b3a;
+     text-shadow: -1px 5px 7px rgba(0,0,0,0.62);
+      font-family:Bradley Hand, cursive;
+       transition: 0.5s;
+ }
+ 
+ .r {
+      width: 70%;
+      display: block;
+      margin: 0 auto;
+       font-family:Bradley Hand, cursive;
+ }
+ 
+.kk {
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+.eee {
+    width: 70%;
+    justify-content: center;
+    display: block;
+    margin: 0 auto;
+     font-family:Bradley Hand, cursive;
+}
+
+.h {
+     border-bottom: 10px solid #a68b95; 
+     padding: 20px;
+}
+
+ .ppp {
+     width: 20%;
+     border: 5px solid black;
+     border-radius: 5px;
+     padding: 20px;
+     background-color: #f0ecbb;
+     text-shadow: -1px 5px 7px rgba(0,0,0,0.62);
+      font-family:Bradley Hand, cursive;
+ }
+ 
+  .ppp:hover {
+     width: 20%;
+     border: 5px solid black;
+     border-radius: 5px;
+     padding: 20px;
+     background-color: #c9c595;
+     text-shadow: -1px 5px 7px rgba(0,0,0,0.62);
+      font-family:Bradley Hand, cursive;
+           transition: 0.5s;
+ }
+ 
+ .jjj {
+       width: 20%;
+     border: 5px solid black;
+     border-radius: 5px;
+     padding: 20px;
+     background-color: #e9c7eb;
+     text-shadow: -1px 5px 7px rgba(0,0,0,0.62); 
+      font-family:Bradley Hand, cursive;
+ }
+ 
+  .jjj:hover {
+       width: 20%;
+     border: 5px solid black;
+     border-radius: 5px;
+     padding: 20px;
+     background-color:#c3a3c4;
+     text-shadow: -1px 5px 7px rgba(0,0,0,0.62); 
+      font-family:Bradley Hand, cursive;
+       transition: 0.5s;
+ }
+ 
+.sss {
+      width: 20%;
+     border: 5px solid black;
+     border-radius: 5px;
+     padding: 20px;
+     background-color: #b4cadb;
+     text-shadow: -1px 5px 7px rgba(0,0,0,0.62); 
+      font-family:Bradley Hand, cursive;
+}
+
+.sss:hover {
+      width: 20%;
+     border: 5px solid black;
+     border-radius: 5px;
+     padding: 20px;
+     background-color: #8da4b5;
+     text-shadow: -1px 5px 7px rgba(0,0,0,0.62); 
+      font-family:Bradley Hand, cursive;
+       transition: 0.5s;
+}
+
+    .sg {
+        display: flex;
+        justify-content: space-between;
+    }
+    
+.ur {
+     border-bottom: 10px solid #a68b95; 
+     padding: 20px;
+     text-shadow: 2px 1px 7px rgba(0, 0, 0, 0.8);
+}
+
+.rsh {
+    border-bottom: 10px solid #a68b95; 
+     padding: 20px;
+     text-shadow: 2px 1px 7px rgba(0, 0, 0, 0.8);
+}
+
+
+.hdg {
+    width: 30%;
+}
+
+.tt {
+    border-bottom: 10px solid #a68b95; 
+     padding: 20px;
+}
+
+.ys {
+    text-align: center;
+    text-decoration: underline;
+}
+
+
+.kkkk {
+      border-bottom: 10px solid #a68b95; 
+     padding: 20px;
+}
+
+
+
